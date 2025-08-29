@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #EA526F;
+  --color-secondary: #F07060;
+  --color-accent: #10b981;
+  --color-alert: #ef4444;
+  --color-neutral-50: #f7f7f7;
+}
